@@ -6,4 +6,6 @@
     <string name="subtract">−</string>
     <string name="multiply">×</string>
     <string name="divide">÷</string>
+    <string name="title">Simple Calculator</string>
+    <string name="clear">Clear</string>
 </resources>

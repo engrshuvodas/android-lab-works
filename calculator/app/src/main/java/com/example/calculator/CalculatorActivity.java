@@ -22,6 +22,12 @@ public class CalculatorActivity extends AppCompatActivity {
         findViewById(R.id.buttonSubtract).setOnClickListener(v -> showResult('-'));
         findViewById(R.id.buttonMultiply).setOnClickListener(v -> showResult('*'));
         findViewById(R.id.buttonDivide).setOnClickListener(v -> showResult('/'));
+        findViewById(R.id.buttonClear).setOnClickListener(v -> {
+            editTextFirst.setText("");
+            editTextSecond.setText("");
+            textViewResult.setText("");
+            editTextFirst.requestFocus();
+        });
     }
 
     private void showResult(char operator) {

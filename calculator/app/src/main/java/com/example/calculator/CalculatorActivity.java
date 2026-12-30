@@ -5,7 +5,7 @@ import android.os.Bundle;
 import android.widget.EditText;
 import android.widget.TextView;
 
-public class MainActivity extends AppCompatActivity {
+public class CalculatorActivity extends AppCompatActivity {
     EditText editTextFirst;
     EditText editTextSecond;
     TextView textViewResult;
@@ -13,7 +13,7 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
+        setContentView(R.layout.activity_calculator);
         editTextFirst = findViewById(R.id.editTextFirst);
         editTextSecond = findViewById(R.id.editTextSecond);
         textViewResult = findViewById(R.id.textViewResult);

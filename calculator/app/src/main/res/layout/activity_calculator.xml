@@ -34,39 +34,23 @@
 
         <Button
             android:id="@+id/buttonAdd"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_margin="4dp"
-            android:layout_weight="1"
-            android:text="@string/add"
-            android:textSize="24sp" />
+            style="@style/CalculatorButton"
+            android:text="@string/add" />
 
         <Button
             android:id="@+id/buttonSubtract"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_margin="4dp"
-            android:layout_weight="1"
-            android:text="@string/subtract"
-            android:textSize="24sp" />
+            style="@style/CalculatorButton"
+            android:text="@string/subtract" />
 
         <Button
             android:id="@+id/buttonMultiply"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_margin="4dp"
-            android:layout_weight="1"
-            android:text="@string/multiply"
-            android:textSize="24sp" />
+            style="@style/CalculatorButton"
+            android:text="@string/multiply" />
 
         <Button
             android:id="@+id/buttonDivide"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_margin="4dp"
-            android:layout_weight="1"
-            android:text="@string/divide"
-            android:textSize="24sp" />
+            style="@style/CalculatorButton"
+            android:text="@string/divide" />
 
     </LinearLayout>
 

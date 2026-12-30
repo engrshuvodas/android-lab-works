@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Fourth Practical</string>
+    <string name="hint_message">Enter your message</string>
+    <string name="send">Send</string>
+</resources>
